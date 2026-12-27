@@ -8372,6 +8372,7 @@ fn.amba.host
 go.amba.host
 withamp.app
 onamp.dev
+amp.pr
 opentunnel.xyz
 antagonist.cloud
 claude.app
@@ -8604,6 +8605,7 @@ lpg.objectstorage.ch
 rma.objectstorage.ch
 cloudzyro.app
 wnext.app
+clusterz.app
 cnpy.gdn
 *.otap.co
 co.ca
@@ -8654,8 +8656,10 @@ dynamic-dns.info
 feste-ip.net
 knx-server.net
 static-access.net
+merka.space
 craft.me
 realm.cz
+hosting.agentlab.page
 hosting.agentlab.run
 ctfd.io
 crbts.app
@@ -9090,6 +9094,7 @@ v6.navy
 dynv6.net
 v6.rocks
 e4.cz
+apps.arraylake.app
 easypanel.app
 easypanel.host
 *.ewp.live
@@ -9331,7 +9336,9 @@ freedesktop.org
 pvf.cc
 kz.ci
 xyz.ci
+nl0.net
 freemyip.com
+tz.kg
 freshasite.com
 *.frusky.de
 wien.funkfeuer.at
@@ -9386,6 +9393,7 @@ githubusercontent.com
 githubpreview.dev
 github.io
 gitlab.io
+gitmoap.page
 gitpage.si
 glideos.app
 nog.community
@@ -9592,6 +9600,7 @@ gen.ng
 ltd.ng
 ngo.ng
 plc.ng
+hostilo.page
 hstgr.cloud
 hostney.app
 hostney.cloud
@@ -9673,6 +9682,12 @@ iopsys.se
 *.dweb.link
 *.inbrowser.link
 ipifony.net
+preview.xmit.co
+xmit.dev
+madethis.site
+srv.us
+gh.srv.us
+gl.srv.us
 home64.de
 ipv64.de
 ipv64.net
@@ -9785,12 +9800,14 @@ keenetic.io
 keenetic.link
 keenetic.name
 keenetic.pro
+runkeg.dev
 ae.kg
 keymachine.de
 kiloapps.ai
 kiloapps.io
 kinghost.net
 uni5.net
+kleap.io
 kliv.site
 koobin.events
 webthings.io
@@ -9858,6 +9875,8 @@ loginline.services
 loginline.site
 lohmus.me
 *.loop32.app
+louped.dev
+louped.page
 lovable.app
 auth.lovable.app
 lovableproject.com
@@ -9913,6 +9932,7 @@ magicpatternsapp.com
 hb.cldmail.ru
 mailerpage.io
 subscribepage.io
+onmajoriso.com
 matlab.cloud
 modelscape.com
 mwcloudnonprod.com
@@ -9926,6 +9946,7 @@ mcpre.ru
 mediatech.by
 mediatech.dev
 hra.health
+appmedo.com
 medusajs.app
 medusajs.site
 meetsurge.page
@@ -9943,6 +9964,7 @@ atoms.world
 pub.atoms.world
 meteorapp.com
 eu.meteorapp.com
+meticulous-preview.app
 co.pl
 *.azurecontainer.io
 azure-api.net
@@ -10056,6 +10078,7 @@ routingthecloud.org
 same-app.com
 same-preview.com
 csx.cc
+miovisionusercontent.com
 miren.app
 miren.systems
 apps.mistral.run
@@ -10095,6 +10118,7 @@ x.mythic-beasts.com
 yali.mythic-beasts.com
 cust.retrosnub.co.uk
 ui.nabu.casa
+ndjp.net
 nanou.page
 kr.object.fin-ncloudstorage.com
 s3-website.kr.object.fin-ncloudstorage.com
@@ -10341,9 +10365,11 @@ opensocial.site
 *.oaiusercontent.com
 chatgpt.site
 opencraft.hosting
+co.cv
 16-b.it
 32-b.it
 64-b.it
+pride.moe
 orsites.com
 operaunite.com
 *.customer-oci.com
@@ -10373,15 +10399,10 @@ gotpantheon.com
 pantheonsite.io
 path.build
 *.paywhirl.com
-*.xmit.co
-xmit.dev
-madethis.site
-srv.us
-gh.srv.us
-gl.srv.us
 pdaspace.cz
 mypep.link
 pplx.app
+phronsandbox.com
 phronusercontent.com
 forgeblocks.com
 id.forgerock.io
@@ -10397,6 +10418,7 @@ us.platform.sh
 playcode.site
 pley.games
 plurabase.app
+poehali.ws
 cans.page
 onporter.run
 co.bn
@@ -10406,6 +10428,7 @@ mock.pstmn.io
 httpbin.org
 *.prairielearn-user-content.com
 prequalifyme.today
+previewship.net
 xen.prgmr.com
 ec.cc
 eu.cc
@@ -10473,6 +10496,7 @@ readthedocs.io
 rwx.run
 rhcloud.com
 instances.spawn.cc
+apps.redo.cloud
 *.clusters.rdpa.co
 *.srvrless.rdpa.co
 reliantlabs.dev
@@ -10666,7 +10690,6 @@ schokokeks.net
 gov.scot
 service.gov.scot
 mygov.scot
-scrysec.com
 client.scrypted.io
 firewall-gateway.com
 firewall-gateway.de
@@ -10703,6 +10726,7 @@ com.fo
 wz.io
 wz.org
 mo-siemens.io
+simularbox.app
 siteleaf.net
 skyscribe.site
 sliplane.app
@@ -10776,6 +10800,7 @@ stackit.run
 stackit.zone
 sryze.cc
 indevs.in
+onstacks.site
 musician.io
 novecore.site
 staticrun.app
@@ -10899,6 +10924,7 @@ clan.rip
 lima-city.rocks
 webspace.rocks
 lima.zone
+furry.biz
 xwx.me
 *.transurl.be
 *.transurl.eu
