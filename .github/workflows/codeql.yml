@@ -17,6 +17,15 @@ on:
   pull_request:
     # The branches below must be a subset of the branches above
     branches: [ "master" ]
+    # Skip analysis for changes that cannot affect results (e.g. automated
+    # public suffix list data updates) to save scarce macOS runner capacity.
+    # "push" is intentionally not filtered so master always has a baseline
+    # analysis for PR comparisons.
+    paths:
+      - "**/*.swift"
+      - "**/*.py"
+      - "Package.swift"
+      - ".github/workflows/codeql.yml"
   schedule:
     - cron: '18 19 * * 3'
 
