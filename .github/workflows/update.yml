@@ -8,12 +8,12 @@ on:
 jobs:
   update-psl:
 
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@v3
     - name: Update PSL
-      run: python update-psl.py
+      run: python3 update-psl.py
     - name: Create pull request to commit updated psl
       uses: peter-evans/create-pull-request@v5
       with:
